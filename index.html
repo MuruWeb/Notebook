@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BooKsky</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="navbar p-3">
+
+        <h1>Booksky</h1>
+    </div>
+
+    
+    <div class="container">
+        <div class="book-container">
+            <h2>Rich dad Poor Dad</h2>
+            <h3>Robert</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident illum repellendus adipisci ipsum
+                voluptatibus obcaecati, repellat corporis, eligendi perspiciatis assumenda voluptas ullam accusantium!
+                Eum
+                ullam illo maiores exercitationem earum modi.</p>
+            <button onclick="deletebook(event)">Delete</button>
+            
+        </div>
+        </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h1>Add Book</h1>
+        <input type="text" placeholder="book title" id="book-title-input">
+        <input type="text" placeholder="book author" id="book-author-input">
+        <textarea placeholder="short discription" id="short-discription-input"></textarea>
+        <button id="add-book">ADD</button>
+        <button id="cancel-popup">CANCEL</button>
+
+    </div>
+    <button class="popup-button" id="popup-add-button">+</button>
+
+
+
+
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

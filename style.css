@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+
+    background-image: url("pexels-quang-nguyen-vinh-222549-2649403.jpg");
+    color: #a2a5b3;
+    align-content: center;
+    background-size: cover;
+
+}
+
+.navbar {
+
+    background-color: crimson;
+    color: wheat;
+
+}
+
+
+.book-container {
+    
+    background:transparent;
+    border: 2px solid #d6cccc;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .5); 
+    width: 30%;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 20px;
+    backdrop-filter: blur(5px);
+    position: relative;
+  
+}
+
+
+.book-container h2 {
+    color: crimson;
+    text-transform: uppercase
+}
+
+.book-container p {
+    color: wheat;
+    text-transform: capitalize;
+
+}
+
+.book-container button {
+    padding: 3px 5px 3px 5px;
+    background-color: crimson;
+    color: wheat;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.popup-button {
+
+    background-color: crimson;
+    color: wheat;
+    padding: 0px 25px 10px 25px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    border-radius: 100%;
+    font-size: 50px;
+    border: none;
+
+}
+
+.popup-overlay {
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+    
+}
+
+.popup-box {
+    background-color: crimson;
+    width: 30%;
+    z-index: 2;
+    position: absolute;
+    top: 30%;
+    left: 35%;
+    padding: 30px;
+    border-radius: 30px;
+    display: none;
+   
+
+}
+
+.popup-box input {
+    background: transparent;
+    border: none;
+    border-bottom: solid black 2px;
+    height: 50px;
+    width: 100%;
+    margin-top: 10px;
+    padding-left: 10px;
+
+}
+
+.popup-box textarea {
+    background: transparent;
+    border: none;
+    border-bottom: solid black 2px;
+    height: 100px;
+    width: 100%;
+    margin-top: 10px;
+    padding-left: 10px;
+
+}
+
+.popup-box input:focus {
+
+    outline: none;
+
+}
+
+.popup-box textarea:focus {
+
+    outline: none;
+
+}
+
+.popup-box input::placeholder {
+
+    text-transform: capitalize;
+    color: wheat;
+
+}
+
+.popup-box textarea::placeholder {
+    text-transform: capitalize;
+    color: wheat;
+
+}
+
+.popup-box button {
+
+    background-color: wheat;
+    color: black;
+    padding: 2px 5px 2px 5px;
+    border: none;
+    border-radius: 3px;
+    font-weight: 600;
+    margin: 5px;
+
+}
+
+.popup-box button:hover {
+
+    background-color: black;
+    color: aliceblue;
+    padding: 2px 5px 2px 5px;
+    border: none;
+    border-radius: 3px;
+    font-weight: 600;
+    margin: 5px;
+
+}
